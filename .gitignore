@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+trabajo_vintage/
+datos_vintage/
+salidas_vintage/
+blender_portable/

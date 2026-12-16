@@ -1,0 +1,849 @@
+[
+{
+"nombre": "Anton Sanchez",
+"hoja": "6272 I",
+"anio": 1988,
+"mb": 8.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/anton_sanchez-dominican_republic-50k-6272i-1988.pdf"
+},
+{
+"nombre": "Arroyo Cana",
+"hoja": "6172 III",
+"anio": 1999,
+"mb": 10.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/arroyo_cana-dominican_republic-50k-6172iii-1999.pdf"
+},
+{
+"nombre": "Arroya Dulce",
+"hoja": "5969 IV",
+"anio": 1988,
+"mb": 8.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/arroyo_dulce-dominican_republic-50k-5969iv-1988.pdf"
+},
+{
+"nombre": "Azua",
+"hoja": "6071 II",
+"anio": 1988,
+"mb": 10.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/azua-dominican_republic-50k-6071ii-1988.pdf"
+},
+{
+"nombre": "Bani",
+"hoja": "6170 IV",
+"anio": 1988,
+"mb": 9.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/bani-dominican_republic-50k-6170iv-1988.pdf"
+},
+{
+"nombre": "Banica",
+"hoja": "5873 II",
+"anio": 1968,
+"mb": 8.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/banica-dominican_republic-50k-5873ii-1968.pdf"
+},
+{
+"nombre": "Barahona",
+"hoja": "5970 I",
+"anio": 1988,
+"mb": 7.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/barahona-dominican_republic-50k-5970i-1988.pdf"
+},
+{
+"nombre": "Barrancon",
+"hoja": "5975 I",
+"anio": 1984,
+"mb": 9.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/barrancon-dominican_republic-50k-5975i-1984.pdf"
+},
+{
+"nombre": "Barrera",
+"hoja": "6070 IV",
+"anio": 1968,
+"mb": 7.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/barrera-dominican_republic-50k-6070iv-1968.pdf"
+},
+{
+"nombre": "Bavaro",
+"hoja": "6572 III",
+"anio": 1967,
+"mb": 6.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/bavaro-dominican_republic-50k-6572iii-1967.pdf"
+},
+{
+"nombre": "Bayaguana",
+"hoja": "6272 II",
+"anio": 1988,
+"mb": 6.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/bayaguana-dominican_republic-50k-6272ii-1988.pdf"
+},
+{
+"nombre": "Boca Cachon",
+"hoja": "5871 IV",
+"anio": 1984,
+"mb": 9.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/boca_cachon-dominican_republic-50k-5871iv-1984.pdf"
+},
+{
+"nombre": "Boca Chica",
+"hoja": "6271 II",
+"anio": 1999,
+"mb": 7.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/boca_chica-dominican_republic-50k-6271ii-1999.pdf"
+},
+{
+"nombre": "Boca del Soco",
+"hoja": "6371 II",
+"anio": 1984,
+"mb": 6.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/boca_del_soco-dominican_republic-50k-6371ii-1984.pdf"
+},
+{
+"nombre": "Bonao",
+"hoja": "6172 IV",
+"anio": 1966,
+"mb": 7.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/bonao-dominican_republic-50k-6172iv-1966.pdf"
+},
+{
+"nombre": "Buen Hombre",
+"hoja": "5975 IV",
+"anio": 1988,
+"mb": 10.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/buen_hombre-dominican_republic-50k-5975iv-1988.pdf"
+},
+{
+"nombre": "Cabo Rojo",
+"hoja": "5869 I",
+"anio": 1989,
+"mb": 8.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/cabo_rojo-dominican_republic-50k-5869i-1989.pdf"
+},
+{
+"nombre": "Cebrera",
+"hoja": "6274 IV",
+"anio": 1997,
+"mb": 6.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/cabrera-dominican_republic-50k-6274iv-1997.pdf"
+},
+{
+"nombre": "Cevicos",
+"hoja": "6273 III",
+"anio": 1967,
+"mb": 7.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/cevicos-dominican_republic-50k-6273iii-1967.pdf"
+},
+{
+"nombre": "Comendador",
+"hoja": "5872 I",
+"anio": 1994,
+"mb": 8.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/comendador-dominican_republic-50k-5872i-1994.pdf"
+},
+{
+"nombre": "Constanza",
+"hoja": "6072 I",
+"anio": 1988,
+"mb": 8.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/constanza-dominican_republic-50k-6072i-1988.pdf"
+},
+{
+"nombre": "Cotui",
+"hoja": "6173 II",
+"anio": 1988,
+"mb": 6.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/cotui-dominican_republic-50k-6173ii-1988.pdf"
+},
+{
+"nombre": "Dajabon",
+"hoja": "5874 I",
+"anio": 1968,
+"mb": 7.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/dajabon-dominican_republic-50k-5874i-1968.pdf"
+},
+{
+"nombre": "Derrumbadero",
+"hoja": "5972 III",
+"anio": 1968,
+"mb": 7.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/derrumbadero-dominican_republic-50k-5972iii-1968.pdf"
+},
+{
+"nombre": "Diferencia",
+"hoja": "5973 I",
+"anio": 1968,
+"mb": 8.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/diferencia-dominican_republic-50k-5973i-1968.pdf"
+},
+{
+"nombre": "Duverge",
+"hoja": "5871 II",
+"anio": 1988,
+"mb": 7.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/duverge-dominican_republic-50k-5871ii-1988.pdf"
+},
+{
+"nombre": "El Cercado",
+"hoja": "5872 II",
+"anio": 1984,
+"mb": 9.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/el_cercado-dominican_republic-50k-5872ii-1984.pdf"
+},
+{
+"nombre": "El Mamey",
+"hoja": "5975 II",
+"anio": 1988,
+"mb": 8.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/el_mamey-dominican_republic-50k-5975ii-1988.pdf"
+},
+{
+"nombre": "El Salado",
+"hoja": "6472 II",
+"anio": 1984,
+"mb": 6.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/el_salado-dominican_republic-50k-6472ii-1984.pdf"
+},
+{
+"nombre": "El Seibo",
+"hoja": "6372 II",
+"anio": 1988,
+"mb": 5.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/el_seibo-dominican_republic-50k-6372ii-1988.pdf"
+},
+{
+"nombre": "El Valle",
+"hoja": "6372 IV",
+"anio": 1988,
+"mb": 7.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/el_valle-dominican_republic-50k-6372iv-1988.pdf"
+},
+{
+"nombre": "Enriquillo",
+"hoja": "5969 I",
+"anio": 1988,
+"mb": 10.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/enriquillo-dominican_republic-50k-5969i-1988.pdf"
+},
+{
+"nombre": "Esperanza",
+"hoja": "6074 IV",
+"anio": 1988,
+"mb": 7.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/esperanza-dominican_republic-50k-6074iv-1988.pdf"
+},
+{
+"nombre": "Fantino",
+"hoja": "6173 III",
+"anio": 1988,
+"mb": 6.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/fantino-dominican_republic-50k-6173iii-1988.pdf"
+},
+{
+"nombre": "Gajo de Monte",
+"hoja": "6072 IV",
+"anio": 1968,
+"mb": 10.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/gajo_de_monte-dominican_republic-50k-6072iv-1968.pdf"
+},
+{
+"nombre": "Galvan",
+"hoja": "5971 IV",
+"anio": 1988,
+"mb": 8.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/galvan-dominican_republic-50k-5971iv-1988.pdf"
+},
+{
+"nombre": "Gaspar Hernandez",
+"hoja": "6174 IV",
+"anio": 1988,
+"mb": 9.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/gaspar_hernandez-dominican_republic-50k-6174iv-1988.pdf"
+},
+{
+"nombre": "Guayabito",
+"hoja": "6174 II",
+"anio": 1999,
+"mb": 7.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/guayabito-dominican_republic-50k-6174ii-1999.pdf"
+},
+{
+"nombre": "Guaymate",
+"hoja": "6471 IV",
+"anio": 1984,
+"mb": 5.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/guaymate-dominican_republic-50k-6471iv-1984.pdf"
+},
+{
+"nombre": "Guerra",
+"hoja": "6271 I",
+"anio": 1999,
+"mb": 5.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/guerra-dominican_republic-50k-6271i-1999.pdf"
+},
+{
+"nombre": "Hato Mayor del Ray",
+"hoja": "6372 III",
+"anio": 1988,
+"mb": 6.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/hato_mayor_del_rey-dominican_republic-50k-6372iii-1988.pdf"
+},
+{
+"nombre": "Imbert",
+"hoja": "6075 III",
+"anio": 1988,
+"mb": 7.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/imbert-dominican_republic-50k-6075iii-1988.pdf"
+},
+{
+"nombre": "Isla Beata",
+"hoja": "5968 IV",
+"anio": 1968,
+"mb": 7.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/isla_beata-dominican_republic-50k-5968iv-1968.pdf"
+},
+{
+"nombre": "Janico",
+"hoja": "6073 IV",
+"anio": 1988,
+"mb": 10.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/janico-dominican_republic-50k-6073iv-1988.pdf"
+},
+{
+"nombre": "Jarabacoa",
+"hoja": "6073 II",
+"anio": 1988,
+"mb": 10.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/jarabacoa-dominican_republic-50k-6073ii-1988.pdf"
+},
+{
+"nombre": "Jicome",
+"hoja": "5973 IV",
+"anio": 1968,
+"mb": 8.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/jicome-dominican_republic-50k-5973iv-1968.pdf"
+},
+{
+"nombre": "Juan de Herrera",
+"hoja": "5972 I",
+"anio": 1989,
+"mb": 10.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/juan_de_herrera-dominican_republic-50k-5972i-1989.pdf"
+},
+{
+"nombre": "Juanillo",
+"hoja": "6571 III",
+"anio": 1990,
+"mb": 6.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/juanillo-dominican_republic-50k-6571iii-1990.pdf"
+},
+{
+"nombre": "La Cienaga",
+"hoja": "5970 II",
+"anio": 1988,
+"mb": 7.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_cienaga-dominican_republic-50k-5970ii-1988.pdf"
+},
+{
+"nombre": "La Descubierta",
+"hoja": "5871 I",
+"anio": 1989,
+"mb": 8.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_descubierta-dominican_republic-50k-5871i-1989.pdf"
+},
+{
+"nombre": "La Granchorra",
+"hoja": "6470 I",
+"anio": 1984,
+"mb": 6.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_granchorra-dominican_republic-50k-6470i-1984.pdf"
+},
+{
+"nombre": "La Jagua",
+"hoja": "6273 II",
+"anio": 1988,
+"mb": 7.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_jagua-dominican_republic-50k-6273ii-1988.pdf"
+},
+{
+"nombre": "La Monteria",
+"hoja": "6171 III",
+"anio": 1988,
+"mb": 9.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_monteria-dominican_republic-50k-6171iii-1988.pdf"
+},
+{
+"nombre": "La Romana",
+"hoja": "6471 III",
+"anio": 1984,
+"mb": 8.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_romana-dominican_republic-50k-6471iii-1984.pdf"
+},
+{
+"nombre": "La Salina",
+"hoja": "5970 IV",
+"anio": 1989,
+"mb": 8.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_salina-dominican_republic-50k-5970iv-1989.pdf"
+},
+{
+"nombre": "La Vacama",
+"hoja": "6472 I",
+"anio": 1984,
+"mb": 7.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_vacama-dominican_republic-50k-6472i-1984.pdf"
+},
+{
+"nombre": "La Vega",
+"hoja": "6073 I",
+"anio": 1988,
+"mb": 8.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/la_vega-dominican_republic-50k-6073i-1988.pdf"
+},
+{
+"nombre": "Lamedero",
+"hoja": "5973 II",
+"anio": 1968,
+"mb": 8.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/lamedero-dominican_republic-50k-5973ii-1968.pdf"
+},
+{
+"nombre": "Las Galeras",
+"hoja": "6373 I",
+"anio": 1988,
+"mb": 6.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/las_galeras-dominican_republic-50k-6373i-1988.pdf"
+},
+{
+"nombre": "Las Lisas",
+"hoja": "6472 IV",
+"anio": 1984,
+"mb": 8.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/las_lisas-dominican_republic-50k-6472iv-1984.pdf"
+},
+{
+"nombre": "Loma de Cabrera",
+"hoja": "5874 II",
+"anio": 1984,
+"mb": 7.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/loma_de_cabrera-dominican_republic-50k-5874ii-1984.pdf"
+},
+{
+"nombre": "Los Alcarrizos",
+"hoja": "6171 I",
+"anio": 1988,
+"mb": 9.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/los_alcarrizos-dominican_republic-50k-6171i-1988.pdf"
+},
+{
+"nombre": "Los Ladrillos (Arroyo Limon)",
+"hoja": "5973 III",
+"anio": 1984,
+"mb": 8.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/los_ladrillos-arroyo_limon-dominican_republic-50k-5973iii-1984.pdf"
+},
+{
+"nombre": "Los Llanos",
+"hoja": "6371 IV",
+"anio": 1988,
+"mb": 5.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/los_llanos-dominican_republic-50k-6371iv-1988.pdf"
+},
+{
+"nombre": "Luperon",
+"hoja": "6075 IV",
+"anio": 1988,
+"mb": 7.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/luperon-dominican_republic-50k-6075iv-1988.pdf"
+},
+{
+"nombre": "Manabao",
+"hoja": "6073 III",
+"anio": 1999,
+"mb": 8.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/manabao-dominican_republic-50k-6073iii-1999.pdf"
+},
+{
+"nombre": "Mano Juan",
+"hoja": "6470 II",
+"anio": 1984,
+"mb": 6.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/mano_juan-dominican_republic-50k-6470ii-1984.pdf"
+},
+{
+"nombre": "Mao",
+"hoja": "5974 I",
+"anio": 2002,
+"mb": 7.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/mao-dominican_republic-50k-5974i-2002.pdf"
+},
+{
+"nombre": "Martin Garcia",
+"hoja": "5974 IV",
+"anio": 1999,
+"mb": 8.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/martin_garcia-dominican_republic-50k-5974iv-1999.pdf"
+},
+{
+"nombre": "Miches",
+"hoja": "6372 I",
+"anio": 1988,
+"mb": 9.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/miches-dominican_republic-50k-6372i-1988.pdf"
+},
+{
+"nombre": "Moncion",
+"hoja": "5974 II",
+"anio": 1988,
+"mb": 8.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/moncion-dominican_republic-50k-5974ii-1988.pdf"
+},
+{
+"nombre": "Monti Cristi",
+"hoja": "5875 I",
+"anio": 1988,
+"mb": 8.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/monte_cristi-dominican_republic-50k-5875i-1988.pdf"
+},
+{
+"nombre": "Monte Plata",
+"hoja": "6272 III",
+"anio": 1988,
+"mb": 6.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/monte_plata-dominican_republic-50k-6272iii-1988.pdf"
+},
+{
+"nombre": "Nagua",
+"hoja": "6274 III",
+"anio": 1988,
+"mb": 6.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/nagua-dominican_republic-50k-6274iii-1988.pdf"
+},
+{
+"nombre": "Neiba",
+"hoja": "5971 III",
+"anio": 1988,
+"mb": 5.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/neiba-dominican_republic-50k-5971iii-1988.pdf"
+},
+{
+"nombre": "Nizao",
+"hoja": "6170 I",
+"anio": 1988,
+"mb": 9.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/nizao-dominican_republic-50k-6170i-1988.pdf"
+},
+{
+"nombre": "Oviedo",
+"hoja": "5969 III",
+"anio": 1988,
+"mb": 9.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/oviedo-dominican-republic-50k-5969iii-1988.pdf"
+},
+{
+"nombre": "Padre Las Casas",
+"hoja": "6072 III",
+"anio": 1988,
+"mb": 10.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/padre_las_casas-dominican_republic-50k-6072iii-1988.pdf"
+},
+{
+"nombre": "Pedernales",
+"hoja": "5870 II",
+"anio": 1994,
+"mb": 9.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/pedernales-dominican_republic-50k-5870ii-1994.pdf"
+},
+{
+"nombre": "Pedro Corto",
+"hoja": "5972 IV",
+"anio": 1988,
+"mb": 8.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/pedro_corto-dominican_republic-50k-5972iv-1988.pdf"
+},
+{
+"nombre": "Pepillo Salcedo",
+"hoja": "5875 II",
+"anio": 1984,
+"mb": 7.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/pepillo_salcedo-dominican_republic-50k-5875ii-1984.pdf"
+},
+{
+"nombre": "Pimentel",
+"hoja": "6173 I",
+"anio": 1988,
+"mb": 6.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/pimentel-dominican_republic-50k-6173i-1988.pdf"
+},
+{
+"nombre": "Polo",
+"hoja": "5970 III",
+"anio": 1989,
+"mb": 9.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/polo-dominican_republic-50k-5970iii-1989.pdf"
+},
+{
+"nombre": "Puerto Escondido",
+"hoja": "5870 I",
+"anio": 1984,
+"mb": 8.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/puerto_escondido-dominican_republic-50k-5870i-1984.pdf"
+},
+{
+"nombre": "Puerto Plata",
+"hoja": "6075 II",
+"anio": 1988,
+"mb": 7.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/puerto_plata-dominican_republic-50k-6075ii-1988.pdf"
+},
+{
+"nombre": "Punta Cana",
+"hoja": "6571 IV",
+"anio": 1984,
+"mb": 5.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/punta_cana-dominican_republic-50k-6571iv-1984.pdf"
+},
+{
+"nombre": "Punta Ceminche",
+"hoja": "5869 II",
+"anio": 1984,
+"mb": 9.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/punta_ceminche-dominican_republic-50k-5869ii-1984.pdf"
+},
+{
+"nombre": "Ramon Santana",
+"hoja": "6371 I",
+"anio": 1988,
+"mb": 5.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/ramon_santana-dominican_republic-50k-6371i-1988.pdf"
+},
+{
+"nombre": "Restauracion",
+"hoja": "5873 I",
+"anio": 1988,
+"mb": 10.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/restauracion-dominican_republic-50k-5873i-1988.pdf"
+},
+{
+"nombre": "Rincon Chavon",
+"hoja": "6472 III",
+"anio": 1967,
+"mb": 7.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/rincon_chavon-dominican_republic-50k-6472iii-1967.pdf"
+},
+{
+"nombre": "Rio San Juan",
+"hoja": "6174 I",
+"anio": 1988,
+"mb": 8.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/rio_san_juan-dominican_republic-50k-6174i-1988.pdf"
+},
+{
+"nombre": "Sabana Buey",
+"hoja": "6070 I",
+"anio": 1988,
+"mb": 10.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/sabana_buey-dominican_republic-50k-6070i-1988.pdf"
+},
+{
+"nombre": "Sabana de la Mar",
+"hoja": "6373 III",
+"anio": 1988,
+"mb": 6.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/sabana_de_la_mar-dominican_republic-50k-6373iii-1988.pdf"
+},
+{
+"nombre": "Sabana Grande de Boy",
+"hoja": "6272 IV",
+"anio": 1988,
+"mb": 7.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/sabana_grande_de_boya-dominican_republic-50k-6272iv-1988.pdf"
+},
+{
+"nombre": "Sabana Larga",
+"hoja": "6171 IV",
+"anio": 1988,
+"mb": 11.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/sabana_larga-dominican_republic-50k-6171iv-1988.pdf"
+},
+{
+"nombre": "Sabana Queliz",
+"hoja": "6072 II",
+"anio": 1984,
+"mb": 10.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/sabana_queliz-dominican_republic-50k-6072ii-1984.pdf"
+},
+{
+"nombre": "Sabana Yegua",
+"hoja": "6071 III",
+"anio": 1988,
+"mb": 9.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/sabana_yegua-dominican_republic-50k-6071iii-1988.pdf"
+},
+{
+"nombre": "Sabaneta de Yasica",
+"hoja": "6175 III",
+"anio": 1988,
+"mb": 6.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/sabaneta_de_yasica-dominican_republic-50k-6175iii-1988.pdf"
+},
+{
+"nombre": "Salcedo",
+"hoja": "6174 III",
+"anio": 1988,
+"mb": 8.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/salcedo-dominican_republic-50k-6174iii-1988.pdf"
+},
+{
+"nombre": "Salvaleon de Higuey",
+"hoja": "6471 I",
+"anio": 1984,
+"mb": 4.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/salvaleon_de_higuey-dominican_republic-50k-6471i-1984.pdf"
+},
+{
+"nombre": "San Cristobal",
+"hoja": "6171 II",
+"anio": 1988,
+"mb": 7.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/san_cristobal-dominican_republic-50k-6171ii-1988.pdf"
+},
+{
+"nombre": "San Francisco Arriba",
+"hoja": "6074 I",
+"anio": 1967,
+"mb": 9.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/san_francisco_arriba-dominican_republic-50k-6074i-1967.pdf"
+},
+{
+"nombre": "San Jose de las Matas",
+"hoja": "6074 III",
+"anio": 1988,
+"mb": 7.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/san_jose_de_las_matas-dominican_republic-50k-6074iii-1988.pdf"
+},
+{
+"nombre": "San Francisco de Macoris",
+"hoja": "6173 IV",
+"anio": 1988,
+"mb": 5.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/san_francisco_de_macoris-dominican_republic-50k-6173iv-1988.pdf"
+},
+{
+"nombre": "San Jose de Ocoa",
+"hoja": "6071 I",
+"anio": 1988,
+"mb": 11.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/san_jose_de_ocoa-dominican_republic-50k-6071i-1988.pdf"
+},
+{
+"nombre": "San Juan",
+"hoja": "5972 II",
+"anio": 1988,
+"mb": 9.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/san_juan-dominican_republic-50k-5972ii-1988.pdf"
+},
+{
+"nombre": "San Pedro de Macoris",
+"hoja": "6371 III",
+"anio": 1988,
+"mb": 6.1,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/san_pedro_de_macoris-dominican_republic-50k-6371iii-1988.pdf"
+},
+{
+"nombre": "San Rafael del Yuma",
+"hoja": "6471 II",
+"anio": 1984,
+"mb": 5.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/san_rafael_del_yuma-dominican_republic-50k-6471ii-1984.pdf"
+},
+{
+"nombre": "Sanchez",
+"hoja": "6273 I",
+"anio": 1984,
+"mb": 7.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/sanchez-dominican_dominican-50k-6273i-1984.pdf"
+},
+{
+"nombre": "Santa Barbara de Samana",
+"hoja": "6373 IV",
+"anio": 1988,
+"mb": 7.6,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/santa_barbara_de_samana-dominican_republic-50k-6373iv-1988.pdf"
+},
+{
+"nombre": "Santiago",
+"hoja": "6074 II",
+"anio": 1988,
+"mb": 8.3,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/santiago-dominican_republic-50k-6074ii-1988.pdf"
+},
+{
+"nombre": "Santiago Rodriguez",
+"hoja": "5974 III",
+"anio": 1988,
+"mb": 7.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/santiago_rodriguez-dominican_republic-50k-5974iii-1988.pdf"
+},
+{
+"nombre": "Santo Domingo",
+"hoja": "6271 III",
+"anio": 1999,
+"mb": 6.2,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/santo_domingo-dominican_republic-50k-6271iii-1999.pdf"
+},
+{
+"nombre": "Vincente Noble",
+"hoja": "5971 II",
+"anio": 1988,
+"mb": 9.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/vicente_noble-dominican_republic-50k-5971ii-1988.pdf"
+},
+{
+"nombre": "Villa Altagracia",
+"hoja": "6172 II",
+"anio": 2000,
+"mb": 9.7,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/villa_altagracia-dominican_republic-50k-6172ii-2000.pdf"
+},
+{
+"nombre": "Villa Mella",
+"hoja": "6271 IV",
+"anio": 1999,
+"mb": 6.9,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/villa_mella-dominican_republic-50k-6271iv-1999.pdf"
+},
+{
+"nombre": "Villa Riva",
+"hoja": "6273 IV",
+"anio": 1988,
+"mb": 6.5,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/villa_riva-dominican_republic-50k-6273iv-1988.pdf"
+},
+{
+"nombre": "Villa Vasquez",
+"hoja": "5975 III",
+"anio": 1988,
+"mb": 8.4,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/villa_vasquez-dominican_republic-50k-5975iii-1988.pdf"
+},
+{
+"nombre": "Villarpando",
+"hoja": "5971 I",
+"anio": 1988,
+"mb": 10.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/villarpando-dominican_republic-50k-5971i-1988.pdf"
+},
+{
+"nombre": "Yayas de Viajama",
+"hoja": "6071 IV",
+"anio": 1988,
+"mb": 8.8,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/yayas_de_viajama-dominican_republic-50k-6071iv-1988.pdf"
+},
+{
+"nombre": "Zambrana",
+"hoja": "6172 I",
+"anio": 1998,
+"mb": 8.0,
+"url": "https://maps.lib.utexas.edu/maps/topo/dominican_republic/zambrana-dominican_republic-50k-6172i-1998.pdf"
+}
+]
